@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Ticket Booking</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Cinema</p>
+          <h1>Ticket Booking</h1>
+        </div>
+        <button id="ticketsButton" class="nav-button" type="button">Tickets</button>
+      </header>
+
+      <div id="ticketList" class="ticket-list hidden" aria-live="polite"></div>
+
+      <main class="content">
+        <section class="booking-panel">
+          <div class="field-group">
+            <label for="movie">Movie</label>
+            <select id="movie">
+              <option value="Sunrise City">Sunrise City</option>
+              <option value="Night Runner">Night Runner</option>
+              <option value="Space Drift">Space Drift</option>
+            </select>
+          </div>
+
+          <div class="field-group">
+            <label for="date">Date</label>
+            <input id="date" type="date" value="2026-08-24" />
+          </div>
+
+          <div class="field-group">
+            <label for="ticketCount">Tickets</label>
+            <input id="ticketCount" type="number" min="1" max="8" value="2" />
+          </div>
+        </section>
+
+        <section class="screen-area">
+          <div class="screen">SCREEN</div>
+          <div id="seatGrid" class="seat-grid" aria-label="Seat selection"></div>
+        </section>
+
+        <aside class="summary">
+          <h2>Booking Summary</h2>
+          <div class="summary-item">
+            <span>Movie</span>
+            <strong id="summaryMovie">Sunrise City</strong>
+          </div>
+          <div class="summary-item">
+            <span>Date</span>
+            <strong id="summaryDate">2026-08-24</strong>
+          </div>
+          <div class="summary-item">
+            <span>Selected</span>
+            <strong id="summarySeats">0 seats</strong>
+          </div>
+          <div class="summary-item total">
+            <span>Total</span>
+            <strong id="summaryTotal">$0</strong>
+          </div>
+
+          <button id="bookButton" class="book-button">Book Tickets</button>
+        </aside>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
